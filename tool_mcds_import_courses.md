@@ -6,7 +6,7 @@ tool_mcds_import_courses
 
 ## Example Usage
 ```
-{{moodle-api}}/webservice/rest/server.php?wstoken={{user-token}}&{{format}}&wsfunction=tool_mcds_import_courses&courseids[0]=1&courseids[1]=2
+{{moodle-api}}/webservice/rest/server.php?wstoken={{token}}&{{format}}&wsfunction=tool_mcds_import_courses&courseids[0]=1&courseids[1]=2
 ```
 
 ## Parameters
