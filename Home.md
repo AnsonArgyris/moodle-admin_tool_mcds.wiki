@@ -4,14 +4,14 @@
 
 [Mockup](https://github.com/AnsonArgyris/moodle-admin_tool_mcds/files/2115827/MOCKUP.pdf)
 
-Sample config:
+# Sample config:
 **************
 
 https://github.com/moodle/moodle/blob/master/mod/forum/settings.php
 https://github.com/moodle/moodle/blob/master/theme/boost/settings.php
 https://github.com/moodle/moodle/blob/master/lib/adminlib.php
 
-Anne/Anna test page:
+# Anne/Anna test page:
 ********************
 
 if ($hassiteconfig) {
@@ -34,7 +34,7 @@ if ($hassiteconfig) {
 }
 
 
-Sample sub page?
+# Sample sub page?
 ****************
 
 ADMIN_SETTING OBJECTS
