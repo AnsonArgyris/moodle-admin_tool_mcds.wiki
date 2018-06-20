@@ -11,7 +11,16 @@ https://github.com/moodle/moodle/blob/master/mod/forum/settings.php
 https://github.com/moodle/moodle/blob/master/theme/boost/settings.php
 https://github.com/moodle/moodle/blob/master/lib/adminlib.php
 
-# Anne/Anna test page:
+# Anne/Anna lang => tool_mcds.php
+*********************************
+
+defined('MOODLE_INTERNAL') || die();
+
+..
+$string['publishcontent'] = 'Publish all content';
+$string['publishcontent_desc'] = 'Check to enable sharing your courses';
+
+# Anne/Anna test page (settings.php):
 ********************
 
 if ($hassiteconfig) {
