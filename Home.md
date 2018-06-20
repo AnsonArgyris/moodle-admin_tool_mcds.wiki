@@ -11,6 +11,31 @@ https://github.com/moodle/moodle/blob/master/mod/forum/settings.php
 https://github.com/moodle/moodle/blob/master/theme/boost/settings.php
 https://github.com/moodle/moodle/blob/master/lib/adminlib.php
 
+Anne/Anna test page:
+********************
+
+if ($hassiteconfig) {
+    $settings = new admin_settingpage('tool_mcds', get_string('pluginname', 'tool_mcds'));
+    
+// Enable sharing all content        
+	$settings->add(new admin_setting_configcheckbox('tool_mcds/publishcontent', get_string('publishcontent', 'tool_mcds'),
+                    get_string('publishcontent_desc', 'tool_mcds'), 1));
+
+// Enter URL to subscribe to webservice
+    $settings->add(new admin_setting_configtext('tool_mcds/subscribeurl', new lang_string('subscribeurl', 'tool_mcds'),
+        new lang_string('subscribeurl', 'tool_mcds'), '', PARAM_URL, 60));
+
+    $settings->add(new mcds_config_link('tool_mcds/autconf', new lang_string('autoconfigure', 'tool_mcds'),
+        new moodle_url('/admin/tool/mcds/autoconfigws.php')));
+    
+
+
+    $ADMIN->add('tools', $settings);
+}
+
+
+Sample sub page?
+****************
 
 ADMIN_SETTING OBJECTS
  *
