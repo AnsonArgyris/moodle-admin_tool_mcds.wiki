@@ -4,6 +4,14 @@
 
 [Mockup](https://github.com/AnsonArgyris/moodle-admin_tool_mcds/files/2115827/MOCKUP.pdf)
 
+Sample config:
+**************
+
+https://github.com/moodle/moodle/blob/master/mod/forum/settings.php
+https://github.com/moodle/moodle/blob/master/theme/boost/settings.php
+https://github.com/moodle/moodle/blob/master/lib/adminlib.php
+
+
 ADMIN_SETTING OBJECTS
  *
  *  Moodle settings are represented by objects that inherit from the admin_setting
